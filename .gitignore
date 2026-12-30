@@ -1,0 +1,17 @@
+# Compiled C++ programs have no extension on Linux (e.g. pattern1),
+# so ignore every file without an extension...
+*
+!*/
+!*.*
+# ...except these
+!Makefile
+!LICENSE
+
+# Object files and other build output
+*.o
+*.obj
+*.out
+*.exe
+*.so
+*.a
+*.gch
